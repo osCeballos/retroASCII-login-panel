@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio de Sesión ASCII</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Video oculto en el fondo -->
+  <video id="backgroundVideo">
+    <source src="video/trans.mp4" type="video/mp4" />
+  </video>
+
+  <div class="login-container" id="loginContainer">
+    <img src="img/logomenu-01.png" alt="Título del menú" class="menu-image" />
+
+    <form class="login-form" id="loginForm">
+      <label for="username" class="scramble"><span>Usuario:</span></label>
+      <input type="text" id="username" name="username" required />
+
+      <label for="password" class="scramble"><span>Contraseña:</span></label>
+      <input type="password" id="password" name="password" required />
+
+      <div class="ascii-checkbox scramble" id="asciiCheck">
+        <span>[ ] Recordar contraseña</span>
+      </div>
+      <input type="hidden" id="remember" name="remember" value="false" />
+
+      <button type="submit">LOGIN</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
